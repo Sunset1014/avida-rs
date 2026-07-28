@@ -1,0 +1,14 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Snapshot & log data (generated at runtime)
+/snapshots/
+/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
